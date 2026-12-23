@@ -4,6 +4,8 @@ NFL signings, extensions and restructures since January 2026, in one free CSV fi
 
 **[Download nfl-contracts.csv](nfl-contracts.csv)** or see the [dataset page on PlainStats](https://www.plainstatsnfl.com/datasets/nfl-contracts) for the highest-paid deals and typical pay by position.
 
+Also on [Kaggle](https://www.kaggle.com/datasets/raymondfang1324/nfl-contracts-2026-deals-with-sources).
+
 | player | team | deal_type | years | total | per_year | source |
 | --- | --- | --- | --- | --- | --- | --- |
 | Baker Mayfield | TB | extension | 3 | 165000000 | 55000000 | NFL.com |
@@ -61,7 +63,7 @@ deals <- read.csv("https://raw.githubusercontent.com/raymondfang14-hue/nfl-contr
 
 New deals are added on [PlainStats](https://www.plainstatsnfl.com/datasets/nfl-contracts) as they are reported, and this copy checks for changes once a day.
 
-Found a mistake? Open an issue with a link to the report that shows the right figure.
+Found a mistake? Open an issue, or email info@plainstatsnfl.com, with a link to the report that shows the right figure.
 
 ## License and credit
 
