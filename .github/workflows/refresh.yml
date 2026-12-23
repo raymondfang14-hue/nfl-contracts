@@ -1,0 +1,28 @@
+# Once a day, copies the newest file from https://www.plainstatsnfl.com/datasets/nfl-contracts and commits it if it changed.
+name: Refresh data
+
+on:
+  schedule:
+    - cron: '23 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/refresh.py
+      - name: Commit if the file changed
+        run: |
+          git diff --quiet -- nfl-contracts.csv && { echo "No new deals."; exit 0; }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update data, $(date -u +%Y-%m-%d)" -- nfl-contracts.csv
+          git push
