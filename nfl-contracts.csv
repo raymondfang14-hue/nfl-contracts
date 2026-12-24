@@ -1,4 +1,5 @@
 player,gsis_id,team,position,deal_type,date,date_approximate,years,last_season,total,total_is_maximum,per_year,guaranteed,fully_guaranteed,signing_bonus,comment,source,source_url
+Aidan O'Connell,00-0038579,LV,QB,extension,2026-12-23,,3,2029,20000000,,6666667,12000000,,,,NBC Sports (NFL Network's Mike Garafolo),https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/raiders-agree-to-terms-with-oconnell-for-3-years
 Spencer Shrader,00-0039576,IND,K,extension,2026-12-19,,3,2029,15600000,,5200000,,,,,Pro Football Rumors (ESPN's Field Yates; team announcement),https://www.profootballrumors.com/2026/12/colts-sign-k-spencer-shrader-to-extension
 Dylan Horton,00-0039009,HOU,EDGE,extension,2026-12-18,,1,2027,1620000,,1620000,,,150000,,Pro Football Rumors (KPRC 2's Aaron Wilson),https://www.profootballrumors.com/2026/12/texans-extend-de-dylan-horton
 Jake Moody,00-0038562,ATL,K,extension,2026-12-11,,2,2028,6000000,,3000000,,,,,Pro Football Rumors (NFL Network's Mike Garafolo; team announcement),https://www.profootballrumors.com/2026/12/falcons-extend-k-jake-moody
@@ -6,10 +7,11 @@ Sam LaPorta,00-0039065,DET,TE,extension,2026-12-11,,4,2030,76000000,,19000000,43
 Sydney Brown,00-0039002,ATL,S,extension,2026-12-09,,2,2028,10150000,yes,5075000,,,,,Pro Football Rumors (NFL Network's Ian Rapoport),https://www.profootballrumors.com/2026/12/falcons-to-extend-s-sydney-brown
 Jessie Bates III,00-0034675,JAX,S,extension,2026-12-05,,3,2029,66000000,,22000000,36250000,,,,Pro Football Rumors (NFL Network's Ian Rapoport; ESPN's Adam Schefter),https://www.profootballrumors.com/2026/12/jaguars-to-extend-s-jessie-bates
 Ja'Quan McMillian,00-0037384,DEN,CB,extension,2026-12-03,,4,2030,52000000,,13000000,,,,,Pro Football Rumors (ESPN's Adam Schefter; NFL.com: Schefter and NFL Network's Ian Rapoport),https://www.profootballrumors.com/2026/12/broncos-cb-jaquan-mcmillian-agree-on-extension
+Rex Sunahara,00-0036443,CLE,LS,extension,2026-11-27,,4,2030,,,,,,,,Browns Zone,https://www.brownszone.com/2026/11/27/long-snapper-rex-sunahara-ecstatic-after-signing-4-year-extension-with-hometown-team/
 Riley Moss,00-0038552,DEN,CB,extension,2026-11-19,,4,2030,67000000,,16750000,,,,,Pro Football Rumors (NFL Network's Ian Rapoport; figures per The Ringer's Tom Pelissero),https://www.profootballrumors.com/2026/11/broncos-riley-moss-agree-to-extension
 C.J. Henderson,00-0036281,ATL,CB,extension,2026-11-13,,2,2028,20000000,yes,10000000,,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/11/falcons-extend-cb-c-j-henderson
 Cameron Thomas,00-0037815,ATL,EDGE,extension,2026-11-13,,3,2029,33000000,yes,11000000,13000000,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/11/falcons-to-extend-olb-cameron-thomas
-Elijah Higgins,00-0039041,ARI,TE,extension,2026-11-13,,3,2029,26800000,yes,8933333,,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/11/cardinals-extend-te-elijah-higgins
+Elijah Higgins,00-0039041,ARI,TE,extension,2026-11-13,,3,2029,26800000,yes,8933333,11090000,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/11/cardinals-extend-te-elijah-higgins
 Adetomiwa Adebawore,00-0039031,IND,EDGE,extension,2026-11-03,,2,2028,35000000,,17000000,,,13000000,"The report gives $17M a year, which is not the total divided by the years.",Pro Football Rumors,https://www.profootballrumors.com/2026/11/colts-agree-to-2-year-extension-with-dt-adetomiwa-adebawore
 Greg Newsome II,00-0036996,NYG,CB,extension,2026-11-03,,3,2029,46000000,,15330000,32000000,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/11/giants-to-extend-cb-greg-newsome
 Maliek Collins,00-0033131,CLE,IDL,extension,2026-10-24,,2,2028,30000000,,15000000,23000000,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/10/browns-maliek-collins-agree-to-extension
@@ -22,6 +24,7 @@ Tucker Kraft,00-0038996,GB,TE,extension,2026-09-12,,4,2030,75000000,,18750000,,,
 D'Andre Swift,00-0036275,CHI,RB,extension,2026-09-11,,3,2029,33750000,,11250000,27500000,,,,NFL.com,https://www.nfl.com/news/bears-d-andre-swift-agree-to-three-year-33-75-million-extension
 DaQuan Jones,00-0031054,NE,IDL,signing,2026-09-11,,1,2026,3500000,,3500000,,,,,Pro Football Rumors (Ian Rapoport),https://www.profootballrumors.com/2026/09/patriots-to-sign-dt-daquan-jones
 Brevyn Spann-Ford,00-0039530,DAL,TE,extension,2026-09-10,,3,2029,18000000,,6000000,12075000,,,,Field Level Media (NFL Network),https://fieldlevelmedia.com/news/cowboys-signing-te-brevyn-spann-ford-to-3-year-extension/
+Ryan Flournoy,00-0039410,DAL,WR,extension,2026-09-10,,1,2027,6000000,yes,6000000,,,,,Pro Football Rumors (Jordan Schultz),https://www.profootballrumors.com/2026/09/cowboys-to-extend-wr-ryan-flournoy
 Baker Mayfield,00-0034855,TB,QB,extension,2026-09-08,,3,2029,165000000,,55000000,,,,,NFL.com,https://www.nfl.com/news/nfl-network-buccaneers-qb-baker-mayfield-agree-to-three-year-contract-extension
 Christian Gonzalez,00-0039147,NE,CB,extension,2026-09-07,,4,2031,135000000,,33750000,102000000,,33000000,,National Football Post,https://www.nationalfootballpost.com/reports-patriots-make-christian-gonzalez-nfls-top-paid-cornerback
 Jameis Winston,00-0031503,NYG,QB,extension,2026-09-06,,2,2028,13000000,,6500000,,,,,ABC7 New York (ESPN source),https://abc7ny.com/post/source-giants-qb-jameis-winston-reach-2-year-13m-extension/19799744/
@@ -209,6 +212,7 @@ Nick Cross,00-0037616,WAS,S,signing,2026-03-11,,2,2027,14000000,yes,7000000,,,,,
 Quincy Williams,00-0035680,CLE,LB,signing,2026-03-11,,2,2027,13000000,,6500000,9000000,,,,NFL Network (Tom Pelissero) via Pro Football Rumors,https://www.profootballrumors.com/page/149?menu=1
 Trey Hendrickson,00-0033935,BAL,EDGE,signing,2026-03-11,,4,2029,112000000,,28000000,,,,,CBS Sports,https://www.cbssports.com/nfl/news/ravens-trey-hendrickson-contract-maxx-crosby-nfl-free-agency/
 Zonovan Knight,00-0037157,ARI,RB,signing,2026-03-11,,1,2026,1200000,,1200000,25000,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/08/offseason-in-review-arizona-cardinals-6
+Alijah Vera-Tucker,00-0036979,NE,LG,signing,2026-03-10,,3,2028,42000000,,14000000,,,,,AP via WTOP,https://wtop.com/nfl/2026/03/patriots-and-guard-alijah-vera-tucker-agree-on-a-42-million-3-year-deal-ap-source-says/
 Alohi Gilman,00-0036380,KC,S,signing,2026-03-10,yes,3,2028,24750000,,8250000,15000000,,,,Yahoo Sports,https://sports.yahoo.com/articles/kansas-city-chiefs-sign-safety-164553767.html
 Andrew DePaola,00-0029714,MIN,LS,signing,2026-03-10,,1,2026,1730000,,1730000,1730000,,,,Pro Football Rumors (Offseason In Review),https://www.profootballrumors.com/2026/09/offseason-in-review-minnesota-vikings-7
 Benjamin St-Juste,00-0036625,GB,CB,signing,2026-03-10,,2,2027,10000000,,5000000,,,,,Pro Football Rumors (NFL Network Rapoport),https://www.profootballrumors.com/2026/03/packers-to-sign-cb-benjamin-st-juste
@@ -218,6 +222,7 @@ Cameron Lewis,00-0035357,CHI,CB,signing,2026-03-10,,2,2027,6000000,,3000000,,,,,
 Christian Izien,00-0038820,DET,S,signing,2026-03-10,yes,1,2026,2000000,,2000000,1000000,,,,NBC Sports (PFT),https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-izien-agrees-to-one-year-deal-with-lions
 Dawson Knox,00-0035689,BUF,TE,extension,2026-03-10,,3,2028,20000000,,6666667,13460000,,,New three-year contract that replaced his old deal and includes 2026.,Pro Football Rumors (ESPN Fowler; figures per KPRC2 Aaron Wilson),https://www.profootballrumors.com/2026/03/bills-te-dawson-knox-agree-to-new-deal
 Deane Leonard,00-0037320,LAC,CB,signing,2026-03-10,,1,2026,2000000,,2000000,1220000,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/03/chargers-dalvin-tomlinson-agree-to-deal
+Geno Smith,00-0030565,NYJ,QB,restructure,2026-03-10,,1,2026,19500000,,19500000,,,,,ESPN via ABC7 New York,https://abc7ny.com/post/sources-jets-get-qb-trade-raiders-geno-smith/18699877/
 Jake Hummel,00-0037633,HOU,LB,signing,2026-03-10,,2,2027,4750000,,2375000,2150000,2150000,900000,,Pro Football Rumors (KPRC 2's Aaron Wilson),https://www.profootballrumors.com/2026/03/texans-contract-details-smith-rankins-teller-fairbairn-hall-schultz-hummel
 Jordan Elliott,00-0036266,TEN,IDL,signing,2026-03-10,,2,2027,8000000,,4000000,,,,,Pro Football Rumors (ESPN),https://www.profootballrumors.com/2026/03/titans-to-sign-dt-jordan-elliott
 Ka'imi Fairbairn,00-0032726,HOU,K,extension,2026-03-10,,2,2028,13000000,,6500000,11660000,,6000000,,"Pro Football Rumors (Aaron Wilson, KPRC 2)",https://www.profootballrumors.com/2026/03/texans-contract-details-smith-rankins-teller-fairbairn-hall-schultz-hummel
@@ -254,6 +259,7 @@ Cole Strange,00-0038103,LAC,RG,signing,2026-03-09,,2,2027,13000000,,6500000,,,,,
 Cordale Flott,00-0037758,TEN,CB,signing,2026-03-09,,3,2028,45000000,,15000000,,,,,SI,https://www.si.com/nfl/titans/onsi/news/tennessee-titans-strengthen-secondary-cordale-flott-signing
 D'Marco Jackson,00-0037271,CHI,LB,signing,2026-03-09,,2,2027,7500000,,3750000,,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/03/bears-lb-dmarco-jackson-agree-to-deal
 Dane Belton,00-0038123,NYJ,S,signing,2026-03-09,,1,2026,4000000,,4000000,2000000,,,,SI,https://www.si.com/nfl/jets/onsi/news/jets-poach-giants-safety-dane-belton-on-economical-4-million-deal-jackson3
+David Edwards,00-0035668,NO,G,signing,2026-03-09,,4,2029,61000000,,15250000,45000000,,,,Fox 8 Live,https://www.fox8live.com/2026/03/11/saints-make-five-free-agency-signings-new-nfl-league-year-begins
 David Onyemata,00-0033051,NYJ,IDL,signing,2026-03-09,,1,2026,10500000,,10500000,9650000,,7500000,,Pro Football Rumors,https://www.profootballrumors.com/2026/03/jets-to-sign-dt-david-onyemata
 Dee Alford,00-0037034,BUF,CB,signing,2026-03-09,,3,2028,21000000,,7000000,10000000,,,,Pro Football Rumors (Jordan Schultz),https://www.profootballrumors.com/2026/03/bills-cb-dee-alford-agree-to-deal
 Demario Davis,00-0029607,NYJ,LB,signing,2026-03-09,,2,2027,22000000,,11000000,15000000,15000000,,,ESPN via WAFB,https://www.wafb.com/2026/03/09/report-demario-davis-signing-with-jets/
@@ -290,10 +296,12 @@ Matt Gay,00-0035269,LV,K,signing,2026-03-09,,1,2026,1600000,,1600000,1350000,,,,
 Mike Evans,00-0031408,SF,WR,signing,2026-03-09,,3,2028,60400000,,20133333,,,,,AP via KBTX,https://www.kbtx.com/2026/03/09/49ers-bolster-receiving-group-by-agreeing-3-year-deal-with-mike-evans/
 Mitchell Trubisky,00-0033869,TEN,QB,signing,2026-03-09,,2,2027,10500000,,5250000,6830000,,2000000,,Pro Football Rumors (Aaron Wilson),https://www.profootballrumors.com/2026/03/afc-contract-details-doubs-steelers-chiefs-bengals-titans-bills
 Montaric Brown,00-0037313,JAX,CB,signing,2026-03-09,,3,2028,33000000,,11000000,,,,,AP (News4Jax),https://www.news4jax.com/sports/2026/03/09/jaguars-and-cb-montaric-brown-agree-to-a-3-year-33-million-contract-ap-source-says/
+Nakobe Dean,00-0037615,LV,LB,signing,2026-03-09,,3,2028,36000000,,12000000,20000000,,,,NFL.com,https://www.nfl.com/news/raiders-signing-lbs-nakobe-dean-quay-walker-to-three-year-deals
 Nate Adkins,00-0038783,DEN,TE,signing,2026-03-09,yes,1,2026,1640000,,1640000,300000,,,,Pro Football Rumors (per Aaron Wilson),https://www.profootballrumors.com/2026/08/offseason-in-review-denver-broncos-7
 Neville Gallimore,00-0036366,CHI,IDL,signing,2026-03-09,,2,2027,12000000,,6000000,,,,,SI Bears On SI,https://www.si.com/nfl/bears/onsi/news/chicago-bears-agree-to-2-year-12m-deal-with-dt-neville-gallimore
 Odafe Oweh,00-0036940,WAS,EDGE,signing,2026-03-09,,4,2029,100000000,,25000000,68000000,,,,AP via WTOP,https://wtop.com/washington-commanders/2026/03/commanders-are-adding-odafe-oweh-and-re-signing-laremy-tunsil-ap-sources-say/
 Olamide Zaccheaus,00-0035208,ATL,WR,signing,2026-03-09,,2,2027,4500000,,2250000,2300000,,,,Pro Football Rumors,https://www.profootballrumors.com/players/olamide-zaccheaus
+Quay Walker,00-0037074,LV,LB,signing,2026-03-09,,3,2028,40500000,,13500000,28000000,,,,NFL.com,https://www.nfl.com/news/raiders-signing-lbs-nakobe-dean-quay-walker-to-three-year-deals
 Reed Blankenship,00-0037130,HOU,S,signing,2026-03-09,,3,2028,24750000,,8250000,,,,,TSN,https://www.tsn.ca/nfl/article/blankenship-lands-three-year-2475m-deal-with-texans-n1-48157258/
 Reggie Gilliam,00-0036187,NE,FB,signing,2026-03-09,,3,2028,12000000,yes,4000000,6000000,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/03/patriots-fb-reggie-gilliam-agree-to-deal
 Rico Dowdle,00-0036139,PIT,RB,signing,2026-03-09,,2,2027,12250000,,6125000,,,,,NFL.com,https://www.nfl.com/news/steelers-signing-rb-rico-dowdle-to-two-year-12-25-million-deal
@@ -307,13 +315,14 @@ Tremaine Edmunds,00-0034673,NYG,LB,signing,2026-03-09,,3,2028,36000000,,12000000
 Trent McDuffie,00-0037191,LAR,CB,extension,2026-03-09,,4,2030,124000000,,31000000,100000000,,,,theScore,https://www.thescore.com/nfl/news/3495143/report-rams-ink-mcduffie-to-record-4-year-124-m-deal
 Tyler Allgeier,00-0037263,ARI,RB,signing,2026-03-09,,2,2027,12250000,,6125000,,,,,National Football Post (AP),https://www.nationalfootballpost.com/reports-cardinals-lure-rb-tyler-allgeier-on-12-25m-deal
 Tyler Huntley,00-0035993,BAL,QB,signing,2026-03-09,,2,2027,5000000,,2500000,,,,,Heavy (citing The Athletic),https://heavy.com/sports/nfl/baltimore-ravens/new-contract-backup-quarterback-tyler-huntley/
+Tyler Linderbaum,00-0037825,LV,C,signing,2026-03-09,,3,2028,81000000,,27000000,60000000,,,,NFL.com,https://www.nfl.com/news/raiders-center-tyler-linderbaum-three-year-81-million-contract
 Vederian Lowe,00-0037287,SF,LT,signing,2026-03-09,,2,2027,12000000,yes,6000000,5750000,,,,Pro Football Rumors,https://www.profootballrumors.com/2026/03/49ers-to-sign-t-vederian-lowe
 Zion Johnson,00-0037818,CLE,LG,signing,2026-03-09,,3,2028,49500000,,16500000,32400000,,,,ABC7 NY (AP),https://abc7ny.com/post/browns-bolster-line-reach-deal-guard-zion-johnson/18696627/
 Adam Trautman,00-0036422,DEN,TE,signing,2026-03-08,,3,2028,17000000,,5666667,,,,,NBC Sports/PFT,https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-re-sign-adam-trautman-to-three-year-contract
 Alec Ingold,00-0035125,LAC,FB,signing,2026-03-08,,2,2027,7500000,,3750000,,,,,Pro Football Rumors (Tom Pelissero),https://www.profootballrumors.com/2026/03/chargers-sign-fb-alec-ingold
 Blake Gillikin,00-0035859,ARI,P,signing,2026-03-08,,1,2026,2650000,yes,2650000,,,,,CBS Sports (NFL Network's Mike Garafolo),https://www.cbssports.com/fantasy/football/news/cardinals-blake-gillikin-remaining-in-arizona/
 Daniel Hardy,00-0037843,CHI,EDGE,signing,2026-03-08,,2,2027,5000000,,2500000,,,,,ESPN (Bears 2026 free agency tracker),https://www.espn.com/nfl/story/_/id/48054614/chicago-bears-2026-free-agency-tracker-offseason-moves-signings
-Justin Strnad,00-0036428,DEN,LB,signing,2026-03-08,,3,2028,18000000,,6000000,,,,,AP via WTOP,https://wtop.com/nfl/2026/03/broncos-agree-to-a-3-year-18m-contract-with-inside-linebacker-justin-strnad-ap-source-says/
+Justin Strnad,00-0036428,DEN,LB,signing,2026-03-08,,3,2028,18000000,,6000000,10000000,,,,AP via WTOP,https://wtop.com/nfl/2026/03/broncos-agree-to-a-3-year-18m-contract-with-inside-linebacker-justin-strnad-ap-source-says/
 Sam Ehlinger,00-0036879,DEN,QB,signing,2026-03-08,,1,2026,2000000,,2000000,,,,,Pro Football Rumors (Jordan Schultz),https://www.profootballrumors.com/2026/03/broncos-to-re-sign-qb-sam-ehlinger
 Connor McGovern,00-0035679,BUF,C,signing,2026-03-07,,4,2029,52000000,,13000000,32000000,,,,WKBW (ABC),https://www.wkbw.com/sports/buffalo-bills/buffalo-bills-sign-4-year-deal-with-center-connor-mcgovern
 E.J. Speed,00-0034987,HOU,LB,signing,2026-03-07,,2,2027,13000000,yes,6500000,7500000,,4000000,,Pro Football Rumors; KPRC 2 (Aaron Wilson),https://www.profootballrumors.com/2026/03/texans-to-re-sign-lb-e-j-speed
